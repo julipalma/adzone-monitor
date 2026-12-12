@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-26T14:30:12.598Z",
+  "updatedAt": "2026-12-12T09:45:56.130Z",
   "urls": {
     "10003_adzone.25.01": {
       "id": "10003_adzone.25.01",
@@ -128,10 +128,10 @@
       "configUrl": "https://tn.com.ar/ads.txt",
       "fetchedUrl": "https://tn.com.ar/ads.txt",
       "status": 200,
-      "sha256": "7156fe23728859bc5e53eaf1242eae058bbb93e516393f48082069cfdd43dae8",
-      "bytes": 43005,
-      "etag": "W/\"a7fd-7rf4+2lO+eZGvAsUFiGnLBSdB8Y\"",
-      "lastModified": "Thu, 26 Nov 2026 14:29:58 GMT",
+      "sha256": "36e397de4f743738f3297cddf8ca41760e642ae8e890c3a7674cf748db8a6301",
+      "bytes": 44272,
+      "etag": "W/\"acf0-H7D+HRDLFsMMjjikfhN0dj0LF3s\"",
+      "lastModified": "Sat, 12 Dec 2026 09:45:56 GMT",
       "hints": {}
     }
   },

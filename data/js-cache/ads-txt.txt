@@ -1,4 +1,4 @@
-#Actualizacion 20/10/2026 2
+#Actualizacion 11/12/2026
 
 google.com,pub-5032399323662736,DIRECT,f08c47fec0942fa0
 google.com,pub-6645642512809443,DIRECT,f08c47fec0942fa0
@@ -672,6 +672,32 @@ media.net,8CUY6IX4H,RESELLER
 video.unrulymedia.com,2221906906,RESELLER
 smartadserver.com,3881,RESELLER,060d053dcf45cbf3
 sharethrough.com,3881,RESELLER,060d053dcf45cbf3
+primis.tech,33144,DIRECT,b6b21d256ef43532
+pubmatic.com,156595,RESELLER,5d62403b186f2ace
+google.com,pub-1320774679920841,RESELLER,f08c47fec0942fa0
+openx.com,540258065,RESELLER,6a698e2ec38604c6
+rubiconproject.com,20130,RESELLER,0bfd66d529a55807
+smartadserver.com,3436,RESELLER,060d053dcf45cbf3
+ottadvisors.com,122034096467,RESELLER
+video.unrulymedia.com,776418614052335749,RESELLER,a670c89d4a324e47
+sharethrough.com,3436,RESELLER,d53b998a7bd4ecd2
+indexexchange.com,191923,RESELLER,50b1c356f2c5c8fc
+adform.com,2078,RESELLER,9f5210a2f0999e32
+media.net,8CU695QH7,RESELLER,818f58666cabc936
+video.unrulymedia.com,2338962694,RESELLER,a670c89d4a324e47
+triplelift.com,8210,RESELLER,6c33edb13117fd86
+appnexus.com,16007,RESELLER,f5ab79cb980f11d1
+yahoo.com,59260,RESELLER,e1a5b5b6e3255540
+loopme.com,11280,RESELLER,6c8d5f95897a5a3b
+pubmatic.com,159196,RESELLER,5d62403b186f2ace
+indexexchange.com,192962,RESELLER,50b1c356f2c5c8fc
+media.net,8CUNC948X,RESELLER,818f58666cabc936
+freewheel.tv,sg1260960,RESELLER,74e8e47458f74754
+freewheel.tv,536419-r-524565,RESELLER,74e8e47458f74754
+freewheel.tv,536419-r-523319,RESELLER,74e8e47458f74754
+sharethrough.com,flUyJowI,RESELLER,d53b998a7bd4ecd2
+sharethrough.com,jbYv3ec8,RESELLER,d53b998a7bd4ecd2
+the-ozone-project.com,OZONEPRS0001,RESELLER
 nglcollective.com,467,DIRECT
 tremorhub.com,51vtw,DIRECT,1a4e959a1b50034a
 telaria.com,51vtw,DIRECT,1a4e959a1b50034a
