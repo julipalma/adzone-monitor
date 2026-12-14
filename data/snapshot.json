@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:45:56.130Z",
+  "updatedAt": "2026-12-14T23:31:06.638Z",
   "urls": {
     "10003_adzone.25.01": {
       "id": "10003_adzone.25.01",
@@ -67,13 +67,13 @@
       "configUrl": "https://s1.adzonestatic.com/c/10003_parallax-video2.js",
       "fetchedUrl": "https://s1.adzonestatic.com/c/10003_parallax-video2.js",
       "status": 200,
-      "sha256": "5b4f88b541bd316b933854a375281c8aee6a3cf70e032f0469cb0025bfc0d9f5",
-      "bytes": 11501,
-      "etag": "\"4ca922cb7763e9ecc76d91d297a6f32b\"",
-      "lastModified": "Tue, 11 Aug 2026 22:03:49 GMT",
+      "sha256": "9128643b7d448b0d76f8f3f5695fa10c294a3453946b24907f3478803d7bf4d0",
+      "bytes": 11623,
+      "etag": "\"6a3174e95ee2af3d500c09d39b6ba38d\"",
+      "lastModified": "Mon, 14 Dec 2026 14:40:16 GMT",
       "hints": {
-        "commentV": "3",
-        "buildStamp": "2026-Aug-11 16:03:44"
+        "commentV": "4",
+        "buildStamp": "2026-Dec-14 08:40:10"
       }
     },
     "10003_video-fluid": {

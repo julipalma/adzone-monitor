@@ -3521,3 +3521,46 @@
  tremorhub.com,51vtw,DIRECT,1a4e959a1b50034a
  telaria.com,51vtw,DIRECT,1a4e959a1b50034a
 [2026-12-12T09:45:56.130Z] ads-txt: sha256 7156fe23728859bc… → 36e397de4f743738… | bytes 43005 → 44272 | etag W/"a7fd-7rf4+2lO+eZGvAsUFiGnLBSdB8Y" → W/"acf0-H7D+HRDLFsMMjjikfhN0dj0LF3s" | lastModified Thu, 26 Nov 2026 14:29:58 GMT → Sat, 12 Dec 2026 09:45:56 GMT
+[2026-12-14T23:31:06.320Z] 10003_parallax-video2: diff unificado (anterior vs actual, vía `diff -u`):
+--- /tmp/adzone-diff-fGljoa/old.js	2026-12-14 23:31:06.314355451 +0000
++++ /tmp/adzone-diff-fGljoa/new.js	2026-12-14 23:31:06.314355451 +0000
+@@ -1,6 +1,6 @@
+ // 10003_parallax-video2
+-// v 3
+-// 2026-Aug-11 16:03:44
++// v 4
++// 2026-Dec-14 08:40:10
+ 
+ // update version 1.1
+ 
+@@ -186,6 +186,8 @@
+       t.p_horizontal_expansion = false;
+     }
+ 
++    let available_width = document.documentElement.clientWidth;
++
+     div.style.position = 'relative';
+     let new_div = document.createElement('div');
+     new_div.style.cssText =
+@@ -208,7 +210,10 @@
+       `px;
+     border:0;
+     text-align:right;
+-    top: 0;">
++    top: 0;
++    left:-` +
++      available_width +
++      `px">
+     <div class="adzone_parallax2" style="z-index:1;position: fixed; top: 0px; left: 0px; width: 100vw; height: 100vh; border: none; pointer-events: none; background-color: ` +
+       (p.background_color || 'white') +
+       `;">
+@@ -226,7 +231,7 @@
+     div.appendChild(new_div);
+     div.style.backgroundColor = 'transparent';
+     let r = div.getBoundingClientRect();
+-    let full_width = 'calc(100vw - ' + this.#getScrollbarWidth() + 'px)';
++    let full_width = 'calc(100vw - ' + this.#getScrollbarWidth() + 'px + ' + available_width + 'px)';
+     if (p.horizontal_expansion) {
+       div.style.position = '';
+       div.style.width = full_width;
+[2026-12-14T23:31:06.637Z] 10003_parallax-video2: sha256 5b4f88b541bd316b… → 9128643b7d448b0d… | bytes 11501 → 11623 | etag "4ca922cb7763e9ecc76d91d297a6f32b" → "6a3174e95ee2af3d500c09d39b6ba38d" | lastModified Tue, 11 Aug 2026 22:03:49 GMT → Mon, 14 Dec 2026 14:40:16 GMT | hints {"commentV":"3","buildStamp":"2026-Aug-11 16:03:44"} → {"commentV":"4","buildStamp":"2026-Dec-14 08:40:10"}

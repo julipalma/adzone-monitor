@@ -1,6 +1,6 @@
 // 10003_parallax-video2
-// v 3
-// 2026-Aug-11 16:03:44
+// v 4
+// 2026-Dec-14 08:40:10
 
 // update version 1.1
 
@@ -193,6 +193,7 @@ class adzone_extra_parallax_video {
       t.p_horizontal_expansion=false;
     }
 
+    let available_width = document.documentElement.clientWidth;
 
     div.style.position="relative";
     let new_div = document.createElement("div");
@@ -206,7 +207,8 @@ class adzone_extra_parallax_video {
     width: `+t.width+`px;
     border:0;
     text-align:right;
-    top: 0;">
+    top: 0;
+    left:-`+available_width+`px">
     <div class="adzone_parallax2" style="z-index:1;position: fixed; top: 0px; left: 0px; width: 100vw; height: 100vh; border: none; pointer-events: none; background-color: `+(p.background_color||"white")+`;">
     <img>
     <video style='display:none' autoplay muted playsinline></video>
@@ -222,7 +224,7 @@ class adzone_extra_parallax_video {
     div.appendChild(new_div);
     div.style.backgroundColor="transparent"
     let r = div.getBoundingClientRect();
-    let full_width = "calc(100vw - "+this.#getScrollbarWidth()+"px)";
+    let full_width = "calc(100vw - "+this.#getScrollbarWidth()+"px + "+available_width+"px)";
     if(p.horizontal_expansion) {
       div.style.position="";
       div.style.width=full_width;
