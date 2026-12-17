@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:57:46.723Z",
+  "updatedAt": "2026-12-17T00:57:22.397Z",
   "urls": {
     "10003_adzone.25.01": {
       "id": "10003_adzone.25.01",
@@ -112,14 +112,14 @@
       "configUrl": "https://s1.adzonestatic.com/c/10011_tn-2023-01.js",
       "fetchedUrl": "https://s1.adzonestatic.com/c/10011_tn-2023-01.js",
       "status": 200,
-      "sha256": "6a05150856e9cd670cfb6941368362e36100e9d03200d2b341c4e55e07a0c5aa",
-      "bytes": 58353,
-      "etag": "\"1a468058ac31d6a957593a5e594190df\"",
-      "lastModified": "Wed, 16 Dec 2026 17:39:08 GMT",
+      "sha256": "33c85f8214a61ab9007bd6badef98cdda02078025e2c8a14faf47e41eb46fa76",
+      "bytes": 58347,
+      "etag": "\"afaaeb8693ba1462b5a1acb5be80c00a\"",
+      "lastModified": "Wed, 16 Dec 2026 20:30:01 GMT",
       "hints": {
-        "commentV": "262",
-        "adzoneVersion": "262",
-        "buildStamp": "2026-Dec-16 11:39:03"
+        "commentV": "263",
+        "adzoneVersion": "263",
+        "buildStamp": "2026-Dec-16 14:29:55"
       }
     },
     "ads-txt": {

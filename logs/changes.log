@@ -3739,3 +3739,34 @@
        document.head.appendChild(s5);
      })
 [2026-12-16T18:57:46.723Z] 10011_tn-2023-01: sha256 f01fe97dfd3dc66f… → 6a05150856e9cd67… | bytes 57663 → 58353 | etag "7d61c942482e715fbd6cf8a6af355257" → "1a468058ac31d6a957593a5e594190df" | lastModified Tue, 07 Jul 2026 16:19:40 GMT → Wed, 16 Dec 2026 17:39:08 GMT | hints {"commentV":"260","adzoneVersion":"260","buildStamp":"2026-Jul-07 10:19:35"} → {"commentV":"262","adzoneVersion":"262","buildStamp":"2026-Dec-16 11:39:03"}
+[2026-12-17T00:57:22.032Z] 10011_tn-2023-01: diff unificado (anterior vs actual, vía `diff -u`):
+--- /tmp/adzone-diff-rQZf1y/old.js	2026-12-17 00:57:22.024175590 +0000
++++ /tmp/adzone-diff-rQZf1y/new.js	2026-12-17 00:57:22.024175590 +0000
+@@ -1,6 +1,6 @@
+ // 10011_tn-2023-01
+-// v 262
+-// 2026-Dec-16 11:39:03
++// v 263
++// 2026-Dec-16 14:29:55
+ 
+ if (!adzone) {
+   var adzone = {};
+@@ -12,7 +12,7 @@
+   googletag.cmd = [];
+ }
+ adzone.start_time = new Date().getTime();
+-adzone.version = '262';
++adzone.version = '263';
+ adzone.supertag = 3;
+ adzone.c = [];
+ adzone.d = { requests: {} };
+@@ -1609,7 +1609,7 @@
+ onclick="this.parentElement.parentElement.innerHTML=''"><img style="max-width:40px;max-height:30px;width:30px;height:40px;"src="https://cdn.jsdelivr.net/gh/adzone-io/rm@2.1/icon/close_square.png"></div></div>`;
+     let i = document.createElement('iframe');
+     i.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;border:0;margin:0;z-index:2147483646';
+-    i.src = 'https://s1.adzonestatic.com/stream2/10011/' + (params.campaign || '') + '/index.html';
++    i.src = 'https://s1.adzonestatic.com/stream2/10011/glade_2026-12-17_v3/index.html';
+     d.appendChild(i);
+     document.body.appendChild(d);
+     window.setTimeout(function () {
+[2026-12-17T00:57:22.397Z] 10011_tn-2023-01: sha256 6a05150856e9cd67… → 33c85f8214a61ab9… | bytes 58353 → 58347 | etag "1a468058ac31d6a957593a5e594190df" → "afaaeb8693ba1462b5a1acb5be80c00a" | lastModified Wed, 16 Dec 2026 17:39:08 GMT → Wed, 16 Dec 2026 20:30:01 GMT | hints {"commentV":"262","adzoneVersion":"262","buildStamp":"2026-Dec-16 11:39:03"} → {"commentV":"263","adzoneVersion":"263","buildStamp":"2026-Dec-16 14:29:55"}

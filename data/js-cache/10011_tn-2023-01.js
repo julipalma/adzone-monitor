@@ -1,11 +1,11 @@
 // 10011_tn-2023-01
-// v 262
-// 2026-Dec-16 11:39:03
+// v 263
+// 2026-Dec-16 14:29:55
 
 if(!adzone){var adzone={};}
 if(!googletag){var googletag={};}
 if(!googletag.cmd){googletag.cmd=[];}
-adzone.start_time=new Date().getTime();adzone.version='262';adzone.supertag=3;adzone.c=[];adzone.d={requests:{}};adzone.audiences={ad_events:[]};adzone.fn=adzone.fn||{};adzone.setup_functions=function(a){adzone.slots_executed={};adzone.attached_event_hooks={};adzone.refresh_timeouts={};adzone.event_history=[];adzone.country_code="";if(a.setup_functions_done){return;}
+adzone.start_time=new Date().getTime();adzone.version='263';adzone.supertag=3;adzone.c=[];adzone.d={requests:{}};adzone.audiences={ad_events:[]};adzone.fn=adzone.fn||{};adzone.setup_functions=function(a){adzone.slots_executed={};adzone.attached_event_hooks={};adzone.refresh_timeouts={};adzone.event_history=[];adzone.country_code="";if(a.setup_functions_done){return;}
 a.setup_functions_done=true;a.m=function(e){if(e.data&&e.data.m=="adzone"){adzone.c.push({m:e});adzone.r&&adzone.r();}}
 a.values=a.values||{};a.set=function(k,v){a.values[k]=v;};a.get=function(k){return a.values[k]||null;};a.fn.tab_to_popup_run=function(w){a.format_run(w,131);}
 a.fn.display_to_popup_run=function(w){a.format_run(w,132);}
@@ -179,7 +179,7 @@ a.original_slots[d.id]=document.getElementById(slot_id);if(document.getElementBy
 console.error("**** HACEMOS UNA NUEVA LLAMADA PARA ",slot_id," ****");adzone.refresh_existing_slot(slot_id);window.clearInterval(a.intervals[slot_id]);}},1000);},3000);}
 if(document.location.href.includes("/deportes")||div_id=="ad-slot-top"){delete d.dataset.lazyload;}});var s=document.createElement("style");s.innerHTML='.ad-slot-zocalo {z-index:1001!important}';document.head.appendChild(s);if(document.location.href.includes("sticky-lateral")){let dx=document.createElement("div");dx.style.cssText="z-index:1;position:fixed;bottom:100px;left:0;width:50px;height:200px;background-color:red";document.body.appendChild(dx);}
 a.create_html5_itt=function(params){let x_timeout=params.x_timeout||4;let x_close_timeout=params.autoclose_timeout||15;let d=document.createElement("div");d.id="adzone_html5_itt_container";d.innerHTML=`<div id='adzone_itt_html5_close'style="z-index:2147483647;position:fixed;display:none"><div style="position: fixed !important; top: 15px !important; left: calc(100% - 45px) !important; cursor: pointer !important; z-index: 20000001 !important;"
-onclick="this.parentElement.parentElement.innerHTML=''"><img style="max-width:40px;max-height:30px;width:30px;height:40px;"src="https://cdn.jsdelivr.net/gh/adzone-io/rm@2.1/icon/close_square.png"></div></div>`;let i=document.createElement("iframe");i.style.cssText="position:fixed;top:0;left:0;width:100vw;height:100vh;border:0;margin:0;z-index:2147483646";i.src="https://s1.adzonestatic.com/stream2/10011/"+(params.campaign||"")+"/index.html";d.appendChild(i);document.body.appendChild(d);window.setTimeout(function(){document.querySelector("#adzone_itt_html5_close").style.display="";},x_timeout*1000);window.setTimeout(function(){document.querySelector("#adzone_html5_itt_container").innerHTML="";},x_close_timeout*1000);}
+onclick="this.parentElement.parentElement.innerHTML=''"><img style="max-width:40px;max-height:30px;width:30px;height:40px;"src="https://cdn.jsdelivr.net/gh/adzone-io/rm@2.1/icon/close_square.png"></div></div>`;let i=document.createElement("iframe");i.style.cssText="position:fixed;top:0;left:0;width:100vw;height:100vh;border:0;margin:0;z-index:2147483646";i.src="https://s1.adzonestatic.com/stream2/10011/glade_2026-12-17_v3/index.html";d.appendChild(i);document.body.appendChild(d);window.setTimeout(function(){document.querySelector("#adzone_itt_html5_close").style.display="";},x_timeout*1000);window.setTimeout(function(){document.querySelector("#adzone_html5_itt_container").innerHTML="";},x_close_timeout*1000);}
 a.check_defaults(a);if(a.cancel_all_ads_in_page||a.params.cancel_all_ads_in_page||document.location.href.indexOf("adzone-noads=1")>0){a.log.info("*** No ads in page. ***");return false;}
 googletag.cmd.push(function(){googletag.pubads().addEventListener('slotRenderEnded',function(e){adzone.slot_rendered(e);});googletag.pubads().addEventListener('impressionViewable',function(e){adzone.slot_viewed(e);});});a.log.info("before_run_head end");a.run_when_body(a);}
 adzone.check_defaults=function(a){if(!("params"in a)){a.params={};}
