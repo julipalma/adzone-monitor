@@ -4391,3 +4391,194 @@
          'use strict';
          ((e._print = function (e, t) {
 [2026-12-18T23:55:22.444Z] 10003_adzone.25.01: sha256 dbb704815f45c68a… → c81fb24b2f9f0b52… | bytes 120171 → 120386 | etag "251afb4b54672c6c8ea267f5f2c74d39" → "5f1b2a0a7c17cb29b9ed914bdcf72aca" | lastModified Fri, 13 Nov 2026 12:42:37 GMT → Fri, 18 Dec 2026 22:07:18 GMT | hints {"commentV":"36","buildStamp":"2026-Nov-13 06:42:31"} → {"commentV":"37","buildStamp":"2026-Dec-18 16:07:12"}
+[2026-12-22T20:52:05.138Z] ads-txt: diff unificado (anterior vs actual, vía `diff -u`):
+--- /tmp/adzone-diff-6xCoAo/old.js	2026-12-22 20:52:05.132205694 +0000
++++ /tmp/adzone-diff-6xCoAo/new.js	2026-12-22 20:52:05.132205694 +0000
+@@ -1,4 +1,4 @@
+-#Actualizacion 11/12/2026
++#Actualizacion 22/12/2026
+ 
+ google.com,pub-5032399323662736,DIRECT,f08c47fec0942fa0
+ google.com,pub-6645642512809443,DIRECT,f08c47fec0942fa0
+@@ -755,6 +755,180 @@
+ nuba.io,JKHGrlkjds14,RESELLER
+ pubmatic.com,167356,RESELLER,5d62403b186f2ace
+ appnexus.com,10726,RESELLER,f5ab79cb980f11d1
++ninotmedia.com,b4ccf453875f,DIRECT
++membrana-media.com,bc6a6cae-177f-3136-7fcd-f376e6cd7a86,DIRECT
++notsy.io,bc6a6cae-177f-3136-7fcd-f376e6cd7a86,DIRECT
++adform.com,2218,DIRECT,9f5210a2f0999e32
++admixer.net,d23623c9-fb6d-45a2-9377-90f490525317,DIRECT
++insticator.com,42f5d0d3-5cd9-4738-ba62-b3ac27c07770,DIRECT,b3511ffcafb23a32
++pubmatic.com,160846,RESELLER,5d62403b186f2ace
++appnexus.com,17553,RESELLER,f5ab79cb980f11d1
++smartadserver.com,3627,RESELLER,060d053dcf45cbf3
++adsinteractive.com,39993,RESELLER
++flashb.id,03c8e749-23dd-54bc-956c-1103538f4adf,RESELLER
++pubmatic.com,167254,RESELLER,5d62403b186f2ace
++adform.com,1762,RESELLER,9f5210a2f0999e32
++e-planning.net,ec771b05828a67fa,RESELLER,c1ba615865ed87b2
++krushmedia.com,AJxF6R192a9M6CaTvK,RESELLER,f0220652b4aaebdc
++rubiconproject.com,25692,RESELLER,0bfd66d529a55807
++admatic.de,ade-pub-5138753531,DIRECT
++netaddiction.it,2999,RESELLER
++outbrain.com,0052a42837b505f8ee68b4559b35c4d4d7,RESELLER,0f386b90a31b81ee
++outbrain.com,00d4dc316526d9d36c9bfc3873f33a2ae0,RESELLER,0f386b90a31b81ee
++themediagrid.com,BIH5U6,RESELLER,35d5010d7789b49d
++freewheel.tv,536093-r-524565,RESELLER,74e8e47458f74754
++freewheel.tv,536093-r-523319,RESELLER,74e8e47458f74754
++lijit.com,261548,RESELLER,fafdf38b16bf6b2b
++amxrtb.com,105199787,RESELLER,3adbe8d09f15cf6c
++amxrtb.com,105199806,RESELLER,3adbe8d09f15cf6c
++adtelligent.com,316151,DIRECT,8ce87912eb022a51
++bidmatic.io,b-4d2f7,DIRECT
++152media.info,152M10,RESELLER
++33across.com,0010b00002T3JniAAF,RESELLER,bbea06d9c4d2853c
++xandr.com,11924,RESELLER,f5ab79cb980f11d1
++lijit.com,310770,RESELLER,fafdf38b16bf6b2b
++e-planning.net,835fbafe26d231b1,RESELLER,c1ba615865ed87b2
++pubmatic.com,161562,RESELLER,5d62403b186f2ace
++vidoomy.com,2252369,RESELLER
++video.unrulymedia.com,3139274702404301777,RESELLER,6f752381ad5ec0e5
++orangeclickmedia.com,ach5lxtq1pmgjoz4,RESELLER,cd730d2f56b472c4
++markappmedia.site,533994,RESELLER,1ddf21e4cc2e32a1
++amxrtb.com,105199328,RESELLER,3adbe8d09f15cf6c
++aceex.io,1641,DIRECT,b1cf3c874d5c6682
++hcodemedia.com,585,DIRECT,4ad830b803b0c6b2
++adform.com,3062,RESELLER,9f5210a2f0999e32
++mgid.com,827967,RESELLER,d4c29acad76ce94f
++afront.io,3975,RESELLER
++blabwire.com,b-4d2f7,DIRECT
++adagio.io,1566,RESELLER
++aps.amazon.com,71d4b8ca-53d1-4309-a952-3306259fb046,DIRECT,4582cc3fa09ce42f
++pubmatic.com,160006,RESELLER,5d62403b186f2ace
++pubmatic.com,160096,RESELLER,5d62403b186f2ace
++indexexchange.com,192410,RESELLER,50b1c356f2c5c8fc
++openx.com,540191398,RESELLER,6a698e2ec38604c6
++appnexus.com,1908,RESELLER,f5ab79cb980f11d1
++districtm.io,100962,RESELLER,3fd707be9c4527c3
++appnexus.com,3663,RESELLER,f5ab79cb980f11d1
++rhythmone.com,1654642120,RESELLER,a670c89d4a324e47
++admanmedia.com,726,RESELLER
++sharethrough.com,7144eb80,RESELLER,d53b998a7bd4ecd2
++emxdgt.com,2009,RESELLER,1e1d41537f7cad7f
++contextweb.com,562541,RESELLER,89ff185a4c4e857c
++themediagrid.com,JTQKMP,RESELLER,35d5010d7789b49d
++beachfront.com,14804,RESELLER,e2541279e8e2ca4d
++improvedigital.com,2050,RESELLER
++mintegral.com,10043,RESELLER,0aeed750c80d6423
++sonobi.com,7f5fa520f8,RESELLER,d1a215d9eb5aee9e
++risecodes.com,63832beef8189a00015cb6d3,RESELLER,79929e88b2ba73bc
++uis.mobfox.com,93308,RESELLER,5529a3d1f59865be
++mediago.io,045ac24b888bcf59a09731e7f0f2084f,RESELLER
++adyoulike.com,7463c359225e043c111036d7a29affa5,RESELLER,4ad745ead2958bf7
++minutemedia.com,01gya4708ddm,RESELLER,8777d3ebfed83119
++visiblemeasures.com,1052,RESELLER
++kargo.com,8824,RESELLER,98ccdd9948ed08da
++sovrn.com,258942,DIRECT,fafdf38b16bf6b2b
++connectad.io,455,RESELLER,85ac85a30c93b3e5
++onlinemediasolutions.com,21020,RESELLER,b3868b187e4b6402
++opera.com,pub12058951686464,RESELLER,55a0c5fd61378de3
++richaudience.com,MMuGgvZcVd,RESELLER
++criteo.com,B-061291,DIRECT,9fac4a4a87c2a44f
++themediagrid.com,8RYHC4,DIRECT,35d5010d7789b49d
++pubmatic.com,168313,RESELLER,5d62403b186f2ace
++smartadserver.com,5052,RESELLER,060d053dcf45cbf3
++smartadserver.com,5052-OB,RESELLER,060d053dcf45cbf3
++sharethrough.com,5052,RESELLER,d53b998a7bd4ecd2
++google.com,pub-4272971530084173,RESELLER,f08c47fec0942fa0
++google.com,pub-8417126197537762,DIRECT,f08c47fec0942fa0
++google.com,pub-5767825948286332,DIRECT,f08c47fec0942fa0
++google.com,pub-3166299510873585,DIRECT,f08c47fec0942fa0
++improvedigital.com,2441,RESELLER
++improvedigital.com,2443,RESELLER
++improvedigital.com,2442,RESELLER
++inmobi.com,0acec8aa03004cdc956a64618daa8633,DIRECT,83e75a7ae333ca9d
++inmobi.com,9db26b74b0cb43de95dcfcf712e9a587,DIRECT,83e75a7ae333ca9d
++smaato.com,1100059563,RESELLER,07bcf65f187117b4
++yeahmobi.com,5135082,RESELLER
++media.net,8CUHCR0TP,DIRECT,818f58666cabc936
++media.net,8CUV1R5H1,DIRECT,818f58666cabc936
++media.net,8CUTP57S4,DIRECT,818f58666cabc936
++pubmatic.com,159463,RESELLER,5d62403b186f2ace
++openx.com,537100188,RESELLER,6a698e2ec38604c6
++rubiconproject.com,19396,RESELLER,0bfd66d529a55807
++onetag.com,5d49f482552c9b6,RESELLER,0bfd66d529a55807
++video.unrulymedia.com,3611299104,RESELLER,a670c89d4a324e47
++sharethrough.com,koRtppYA,RESELLER,d53b998a7bd4ecd2
++contextweb.com,563079,RESELLER,89ff185a4c4e857c
++rubiconproject.com,26184,RESELLER,0bfd66d529a55807
++loopme.com,11498,RESELLER,6c8d5f95897a5a3b
++sonobi.com,b43e9530e7,RESELLER,d1a215d9eb5aee9e
++smartadserver.com,4839,RESELLER,060d053dcf45cbf3
++appnexus.com,9818,DIRECT,f5ab79cb980f11d1
++nativo.com,6133,DIRECT,59521ca7cc5e9fee
++nativo.com,6134,RESELLER,59521ca7cc5e9fee
++152media.info,152M1050,RESELLER
++33across.com,0010b00002OCUmCAAX,RESELLER,bbea06d9c4d2853c
++adintouch.com,10017,RESELLER
++adyoulike.com,7e16410ba3667b9583c748e3d4b91e35,RESELLER,4ad745ead2958bf7
++appnexus.com,8035,RESELLER,f5ab79cb980f11d1
++contextweb.com,560921,RESELLER,89ff185a4c4e857c
++e-planning.net,652c3b0b9d66d86f,RESELLER,c1ba615865ed87b2
++eskimi.com,2020000694,RESELLER
++insticator.com,15cc5eba-5987-4213-bfc6-b90620b61880,RESELLER,b3511ffcafb23a32
++loopme.com,11656,RESELLER,6c8d5f95897a5a3b
++netmarvel.com,1012818,RESELLER,b9b555df26e4707f
++openx.com,540709535,RESELLER,6a698e2ec38604c6
++playdigo.com,1948,RESELLER,92011346d63d3c30
++pubmatic.com,156500,RESELLER,5d62403b186f2ace
++pubnative.net,1009948,RESELLER,d641df8625486a7b
++risecodes.com,672b9be6468a120001c7664d,RESELLER,79929e88b2ba73bc
++spotim.market,7e16410ba3667b9583c748e3d4b91e35,RESELLER,077e5f709d15bdbb
++thebrave.io,1234832,RESELLER,c25b2154543746ac
++zetaglobal.net,989,RESELLER
++netaddiction.it,2999,DIRECT
++openx.com,541163168,DIRECT,6a698e2ec38604c6
++rubiconproject.com,11398,RESELLER,0bfd66d529a55807
++adform.com,2668,RESELLER,9f5210a2f0999e32
++bidscube.com,500090,RESELLER,6ecc87a1e0269723
++bidinfluence.com,502631,RESELLER
++decenterads.com,302395,RESELLER
++improvedigital.com,2850,RESELLER
++cas.ai,94980cd0,RESELLER
++pubmatic.com,163753,RESELLER,5d62403b186f2ace
++spotim.market,16360cdda833ee868a626bb3b666f8fa,RESELLER,077e5f709d15bdbb
++adyoulike.com,16360cdda833ee868a626bb3b666f8fa,RESELLER,4ad745ead2958bf7
++onetag.com,76d22ee48dade98,DIRECT,0bfd66d529a55807
++onetag.com,76d22ee48dade98-OB,DIRECT,0bfd66d529a55807
++video.unrulymedia.com,586616193,RESELLER,a670c89d4a324e47
++pubmatic.com,162099,RESELLER,5d62403b186f2ace
++pubmatic.com,162179,RESELLER,5d62403b186f2ace
++richaudience.com,oEB241oSpT,RESELLER
++themediagrid.com,P19GFJ,RESELLER,9fac4a4a87c2a44f
++risecodes.com,6989f18e7accf6000133aca7,DIRECT,79929e88b2ba73bc
++risecodes.com,66fac9081efdb80001a3dc64,RESELLER,79929e88b2ba73bc
++sharethrough.com,4284,RESELLER,d53b998a7bd4ecd2
++themediagrid.com,HW1PGR,RESELLER,9fac4a4a87c2a44f
++nativo.com,6072,RESELLER,59521ca7cc5e9fee
++zetaglobal.net,716,RESELLER
++seedtag.com,69849fd5adf28a0008bc0458,RESELLER
++ogury.com,534c7459-fba8-48b1-82d1-9a6c008551ea,RESELLER,89744fa00d7520a6
++conversantmedia.com,100242,RESELLER,03113cd04947736d
++insticator.com,33982127-4b91-4d23-9273-e18b7738b70f,RESELLER,b3511ffcafb23a32
++freewheel.tv,535664-r-523319,RESELLER,74e8e47458f74754
++rubiconproject.com,17352,RESELLER,0bfd66d529a55807
++rubiconproject.com,23740,RESELLER,0bfd66d529a55807
++rubiconproject.com,22884,DIRECT,0bfd66d529a55807
++lijit.com,258942,DIRECT,fafdf38b16bf6b2b
++lijit.com,258942-eb,DIRECT,fafdf38b16bf6b2b
++contextweb.com,558511,RESELLER,89ff185a4c4e857c
++flashb.id,8c8b0f8c-1ad6-5ac5-a48c-1615589e6c40,DIRECT
++openx.com,559913615,RESELLER,6a698e2ec38604c6
++adyoulike.com,bcf6c423bc90ec180005086dd9935a1b,RESELLER,4ad745ead2958bf7
++risecodes.com,65b9125633dab2000102902c,RESELLER,79929e88b2ba73bc
++triplelift.com,12738,RESELLER,6c33edb13117fd86
++improvedigital.com,2154,RESELLER
++themediagrid.com,QUZDR9,RESELLER,35d5010d7789b49d
++triplelift.com,12465,RESELLER,6c33edb13117fd86
++video.unrulymedia.com,273421059,RESELLER,a670c89d4a324e47
+ pmldigital.com,601443bc2e3f566d1c1d8654,DIRECT
+ appnexus.com,10977,RESELLER,f5ab79cb980f11d1
+ google.com,pub-6437111524977299,RESELLER,f08c47fec0942fa0
+[2026-12-22T20:52:05.166Z] ads-txt: sha256 36e397de4f743738… → c80eb46648c533ad… | bytes 44272 → 52681 | etag W/"acf0-H7D+HRDLFsMMjjikfhN0dj0LF3s" → W/"cdc9-E4slyAyt7VGqptNFV7+jbUrAwPM" | lastModified Sat, 12 Dec 2026 09:45:56 GMT → Tue, 22 Dec 2026 20:50:19 GMT
